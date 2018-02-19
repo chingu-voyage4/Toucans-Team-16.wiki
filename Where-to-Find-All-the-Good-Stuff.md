@@ -8,8 +8,8 @@ Here's some resources you may find helpful:
 * Google it if you don't know it!
 * Slack will fill up and messages we can see today, we may not be able to see hours later.  For that reason, paste them here or in a Google doc
 * For images - https://unsplash.com - Don't use another website's assets
-* Discord can be great for audio chat and I believe it also has the ability to see what another person is working on.
-
+* Discord can be great for audio chat and I believe it also has the ability to see what another person is working on
+* Here's our team's waffle board - it's hooked to our Github repo - [Waffle](https://waffle.io/chingu-voyage4/Toucans-Team-16)
 
 
 
