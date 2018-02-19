@@ -8,6 +8,7 @@ Here's some resources you may find helpful:
 * For images - https://unsplash.com - Don't use another website's assets
 * Discord can be great for audio chat and I believe it also has the ability to see what another person is working on
 * Here's our team's waffle board - it's hooked to our Github repo - [Waffle](https://waffle.io/chingu-voyage4/Toucans-Team-16)
+* Medium has some wonderful articles - here's a really good one (, but check them all out!
 
 
 
