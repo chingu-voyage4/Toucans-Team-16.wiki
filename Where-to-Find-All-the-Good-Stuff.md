@@ -3,6 +3,7 @@ This is a living wiki to help Toucans Team 16 build a great page! If you find so
 Here's some resources you may find helpful:
 
 * Definitely read the Chingu wiki - [Chingu wiki](http://bit.ly/2ExyE0s)
+* Take a look at Chingu's videos and join their channel on YouTube - [Chingu videos](https://www.youtube.com/channel/UCS7zmJXbe7FgTC3sHlUf4jw)
 * Project Manager wiki - [PM wiki](http://bit.ly/2EgJ1q9 ) 
 * Google it if you don't know it!
 * Slack will fill up and messages we can see today, we may not be able to see hours later.  For that reason, paste them here or in a Google doc
