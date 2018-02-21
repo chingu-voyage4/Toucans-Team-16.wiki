@@ -1,8 +1,8 @@
 # Welcome to the Toucans-Team-16!
 
-**Overall Goal and Expectations**
+**Overall Goals and Expectations**
 
-Our team goal is to clone the _______________ site and help each other learn. Our expectation is that each of us will submit a bi-weekl (M and Thurs.) standup and maintain a general understanding and desire to help one another through this process.
+Our team goal is to clone a site on the Blade Runner world and help each other learn. Our expectation is that each of us will submit a bi-weekly (M and Thurs.) stand up and maintain a general understanding and desire to help one another through this process.
 
 **Specific Goal**
 
@@ -69,7 +69,7 @@ Two team members must review and accept the code in order for the pull request t
 * has been reviewed and approved by at least two team members
 * A pull request cannot be accepted and/or reviewed by the same person that created the pull request. So, for example, @lucygracesmom's pull requests must follow this process, be reviewed by two other team members, and be accepted by @jesica when the pull request is ready.
 
-**Coding Standards**
+# **Coding Standards**
 
 **General**
 
@@ -85,6 +85,7 @@ Id names are simple and short. Long id names are formatted like this: <div id="l
 Class names are simple and short. Long class names are formatted like this: <div class="long-class-name"></div>
 All styles must be in the CSS file. No inline styles or <style> tag in the HTML file.
 All JS must be in the JS file. No scripts in the HTML file.
+
 
 **CSS**
 
