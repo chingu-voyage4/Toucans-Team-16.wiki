@@ -1,4 +1,4 @@
-The Kornil articles 
+The Kornil articles - these are great!
 
 [Part 1](https://medium.com/chingu/how-to-not-f-up-your-local-files-with-git-part-3-bf03b27b6e64)
 
