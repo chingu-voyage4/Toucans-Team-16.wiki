@@ -6,7 +6,13 @@ The Kornil articles - these are great!
 
 [Part 3](https://medium.com/chingu/how-to-not-f-up-your-local-files-with-git-part-3-bf03b27b6e64)
 
+https://github.com/Chingu-cohorts/voyage-wiki/wiki/ProjSetup-Git-Workflow
+
 https://github.com/susam/gitpr - Fork and pull request workflow document
+
+https://github.com/Chingu-cohorts/voyage-wiki/wiki/Sprints-Issue-Tracking
+
 https://www.learnenough.com/git-tutorial
+
 https://github.com/ollyjohn/turtles-nineteen/wiki/Git-Workflow
 
