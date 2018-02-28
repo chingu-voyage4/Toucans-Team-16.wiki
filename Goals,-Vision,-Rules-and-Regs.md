@@ -2,15 +2,17 @@
 
 **Overall Goals and Expectations**
 
-Our team goal is to clone a site on the Blade Runner world and help each other learn. Our expectation is that each of us will submit a bi-weekly (M and Thurs.) stand up and maintain a general understanding and desire to help one another through this process.
+Our team goal is to make a landing page based on a fictional organization.  The page - http://www.dinosaurprotectiongroup.com/index.html is our team's inspiration.  We would like to build a great landing page and help each other learn and grow. Our expectation is that each of us will submit a bi-weekly (M and Thurs.) stand up and maintain a general understanding and desire to help one another through this process.
 
 **Specific Goal**
 
-Create a responsive and functionally complete copy of the __________ website's front page.
+Create a responsive and functionally landing page of the a fictional organization called Association for the Protection of Earth (APE).
 
-We'll attempt to copy the design and function of the page to the best of our abilities.
+This Association is a fictional organization loosely based on the Blade Runner world.  
 
-If there's some function we can't copy, we'll leave a placeholder.
+We'll attempt to create a similar design and function of the dinosaur protection group page mentioned above, only with our fictional association (APE). We will attempt this to the best of our abilities while working as a remote team.
+
+We plan to have a Introduction letting users know what our cause is about, a Call to Action where users interested in our cause, may sign up to obtain more information.  There will also be a testimonials section where the user may choose to sign a petition in favor of our cause.  
 
 Also, we can add to or modify the design if we feel we can do better.
 
@@ -42,7 +44,7 @@ Git and GitHub Process
 
 We will host the site from the master branch. All pull requests will be merged into the staging branch and once it's determined that the changes are successful, with no additional bugs (through manual testing), the project manager will merge from the staging branch to the master branch for publication.
 
-Each person's work will be done in their own fork and in a separate branch. Here are some helpful links regarding a similar Git process:
+It is recommended each team member begin work on their various sections in their own fork.  Here are some helpful links regarding a similar Git process:
 
 https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#forking-the-project
 https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#create-a-branch
